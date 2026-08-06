@@ -1,9 +1,9 @@
 Proyecto Brain
 
-🎊 ¡PROYECTO FULLSTACK TERMINADO! 🎊
-Sistema RAG Completo desde cero. Tienes el Cerebro (Java 21 + Spring Boot + PDFBox + Embeddings + Langchain4j) y la Cara (Next.js 15 App Router + TailwindCSS).
-Para realizar Gran Prueba Final:
-1. Servidor de Next.js ya está encendido en terminal actual en el puerto 3000.
-2. Abrir otra pestaña en la terminal, en la carpeta /api y encender el cerebro de Java: mvn spring-boot:run (Asegúrate de tener un manual.pdf en /api/src/main/resources y que ollama run llama3.2 esté encendido en el fondo).
+🎊 ¡PROYECTO FULLSTACK! 🎊
+Sistema RAG Completo desde cero. El Cerebro construido con (Java 21 + Spring Boot + PDFBox + Embeddings + Langchain4j) y la Cara (Next.js 15 App Router + TailwindCSS).
+Para realizar Pruebas:
+1. Servidor de Next.js encender en el puerto 3000.
+2. En otra pestaña en la terminal, en la carpeta /api, encender el cerebro de Java: mvn spring-boot:run (Asegúrate de tener un manual.pdf en /api/src/main/resources y que ollama run llama3.2 esté encendido en el fondo).
 3. Entrar a http://localhost:3000. Enviar una pregunta y la arquitectura fluirá de punta a punta.
 
